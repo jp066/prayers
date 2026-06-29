@@ -1,0 +1,245 @@
+[
+  {
+    "id": 1,
+    "slug": "sinal-da-cruz",
+    "title": "Sinal da Cruz",
+    "category": "Orações Fundamentais",
+    "text": "Pelo sinal da Santa Cruz, livrai-nos, Deus, nosso Senhor, dos nossos inimigos. Em nome do Pai, e do Filho, e do Espírito Santo. Amém.",
+    "source": "Tradição da Igreja",
+    "language": "pt-BR"
+  },
+  {
+    "id": 2,
+    "slug": "pai-nosso",
+    "title": "Pai Nosso",
+    "category": "Orações Fundamentais",
+    "text": "Pai nosso que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino; seja feita a vossa vontade assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal. Amém.",
+    "source": "Mateus 6, 9-13 / Catecismo",
+    "language": "pt-BR"
+  },
+  {
+    "id": 3,
+    "slug": "ave-maria",
+    "title": "Ave Maria",
+    "category": "Orações Fundamentais",
+    "text": "Ave Maria, cheia de graça, o Senhor é convosco, bendita sois vós entre as mulheres e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós pecadores, agora e na hora da nossa morte. Amém.",
+    "source": "Lucas 1, 28-42 / Catecismo",
+    "language": "pt-BR"
+  },
+  {
+    "id": 4,
+    "slug": "gloria-ao-pai",
+    "title": "Glória ao Pai",
+    "category": "Orações Fundamentais",
+    "text": "Glória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.",
+    "source": "Tradição da Igreja",
+    "language": "pt-BR"
+  },
+  {
+    "id": 5,
+    "slug": "credo-apostolico",
+    "title": "Credo (Símbolo dos Apóstolos)",
+    "category": "Orações Fundamentais",
+    "text": "Creio em Deus Pai Todo-Poderoso, Criador do céu e da terra; e em Jesus Cristo, seu único Filho, nosso Senhor; que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria; padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos céus, está sentado à direita de Deus Pai Todo-Poderoso, donde há de vir a julgar os vivos e os mortos. Creio no Espírito Santo; na Santa Igreja Católica; na comunhão dos santos; na remissão dos pecados; na ressurreição da carne; na vida eterna. Amém.",
+    "source": "Símbolo dos Apóstolos / Catecismo",
+    "language": "pt-BR"
+  },
+  {
+    "id": 6,
+    "slug": "salve-rainha",
+    "title": "Salve Rainha",
+    "category": "Orações Marianas",
+    "text": "Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve! A vós bradamos os degredados filhos de Eva. A vós suspiramos, gemendo e chorando neste vale de lágrimas. Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei. E depois deste desterro, mostrai-nos Jesus, bendito fruto do vosso ventre. Ó clemente, ó piedosa, ó doce sempre Virgem Maria. Rogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo. Amém.",
+    "source": "Tradição da Igreja (Hermann de Reichenau)",
+    "language": "pt-BR"
+  },
+  {
+    "id": 7,
+    "slug": "anjo-da-guarda",
+    "title": "Santo Anjo (Anjo da Guarda)",
+    "category": "Orações de Proteção",
+    "text": "Santo Anjo do Senhor, meu zeloso guardador, se a ti me confiou a piedade divina, sempre me rege, me guarda, me governa, me ilumina. Amém.",
+    "source": "Tradição da Igreja",
+    "language": "pt-BR"
+  },
+  {
+    "id": 8,
+    "slug": "vinde-espirito-santo",
+    "title": "Vinde Espírito Santo",
+    "category": "Orações ao Espírito Santo",
+    "text": "Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor. Enviai o vosso Espírito e tudo será criado, e renovareis a face da terra. Ó Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo, fazei que apreciemos retamente todas as coisas segundo o mesmo Espírito e gozemos sempre da sua consolação. Por Cristo, Senhor nosso. Amém.",
+    "source": "Liturgia das Horas",
+    "language": "pt-BR"
+  },
+  {
+    "id": 9,
+    "slug": "ato-de-contricao",
+    "title": "Ato de Contrição",
+    "category": "Orações Penitenciais",
+    "text": "Senhor meu, Jesus Cristo, Deus e homem verdadeiro, Criador e Redentor meu: por serdes Vós quem sois, infinitamente bom e digno de ser amado sobre todas as coisas, e porque me pesa, Senhor, de todo o coração, de Vos ter ofendido, proponho firmemente, ajudado com os auxílios de Vossa divina graça, emendar-me e nunca mais Vos ofender, fugir das ocasiões de pecar, confessar-me e cumprir a penitência que me for imposta. Amém.",
+    "source": "Ritual da Penitência",
+    "language": "pt-BR"
+  },
+  {
+    "id": 10,
+    "slug": "magnificat",
+    "title": "Magnificat (Cântico de Maria)",
+    "category": "Orações Marianas",
+    "text": "A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador; porque pôs os olhos na humildade da sua serva. De hoje em diante, todas as gerações me chamarão bem-aventurada, porque o Todo-Poderoso fez em mim maravilhas; Santo é o seu nome. A sua misericórdia se extendia de geração em geração sobre aqueles que o temem. Manifestou o poder do seu braço, dispersou os soberbos. Derrubou os poderosos de seus tronos e elevou os humildes. Encheu de bens os famintos e despediu os ricos de mãos vazias. Acolheu a Israel, seu servo, lembrado da sua misericórdia, como tinha prometido a nossos pais, a Abraão e à sua descendência para sempre. Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.",
+    "source": "Lucas 1, 46-55 / Liturgia das Horas",
+    "language": "pt-BR"
+  },
+  {
+    "id": 11,
+    "slug": "angelus",
+    "title": "O Angelus",
+    "category": "Orações Marianas",
+    "text": "V. O Anjo do Senhor anunciou a Maria.\nR. E Ela concebeu do Espírito Santo.\n(Ave Maria...)\nV. Eis aqui a serva do Senhor.\nR. Faça-se em mim segundo a Vossa palavra.\n(Ave Maria...)\nV. E o Verbo se fez carne (ou se fez homem).\nR. E habitou entre nós.\n(Ave Maria...)\nV. Rogai por nós, Santa Mãe de Deus.\nR. Para que sejamos dignos das promessas de Cristo.\n\nOremos: Infundi, Senhor, a vossa graça em nossas almas, para que nós, que conhecemos pela anunciação do Anjo a encarnação de Jesus Cristo, vosso Filho, pela sua paixão e morte na cruz, sejamos conduzidos à glória da ressurreição. Pelo mesmo Cristo, Senhor nosso. Amém.",
+    "source": "Tradição Litúrgica",
+    "language": "pt-BR"
+  },
+  {
+    "id": 12,
+    "slug": "regina-caeli",
+    "title": "Regina Caeli (Rainha dos Céus)",
+    "category": "Orações Marianas",
+    "text": "Rainha dos Céus, alegrai-vos, aleluia.\nPorque Aquele que merecestes trazer em vosso seio, aleluia.\nRessuscitou como disse, aleluia.\nRogai por nós a Deus, aleluia.\n\nV. Alegrai-vos e exultai, ó Virgem Maria, aleluia.\nR. Porque o Senhor ressuscitou verdadeiramente, aleluia.\n\nOremos: Ó Deus, que Vos dignastes alegrar o mundo com a ressurreição do Vosso Filho, nosso Senhor Jesus Cristo, concedei-nos, Vos pedimos, pela mediação de Sua Mãe, a Virgem Maria, alcançar as alegrias da vida eterna. Pelo mesmo Cristo, Senhor nosso. Amém.",
+    "source": "Tradição Litúrgica (Tempo Pascal)",
+    "language": "pt-BR"
+  },
+  {
+    "id": 13,
+    "slug": "oracao-sao-miguel-arcanjo",
+    "title": "Oração a São Miguel Arcanjo",
+    "category": "Orações de Proteção",
+    "text": "São Miguel Arcanjo, defendei-nos no combate; sede o nosso refúgio contra as maldades e ciladas do demônio. Ordene-lhe Deus, instantemente o pedimos, e vós, príncipe da milícia celeste, pelo poder divino, precipitai no inferno a satanás e aos outros espíritos malignos, que andam pelo mundo para perder as almas. Amém.",
+    "source": "Papa Leão XIII",
+    "language": "pt-BR"
+  },
+  {
+    "id": 14,
+    "slug": "terco-da-misericordia",
+    "title": "Terço da Divina Misericórdia",
+    "category": "Terços",
+    "text": "(Início: Pai Nosso, Ave Maria e Credo)\n\nNas contas grandes do terço (onde seria o Pai Nosso):\n\"Eterno Pai, eu Vos ofereço o Corpo e o Sangue, a Alma e a Divindade de Vosso diletíssimo Filho, nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro.\"\n\nNas contas pequenas (onde seria a Ave Maria, repete-se 10 vezes):\n\"Pela Sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro.\"\n\nNo final do terço, reza-se três vezes:\n\"Deus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro.\"\n\n(Oração de encerramento opcional):\n\"Ó Sangue e Água que jorrastes do Coração de Jesus como fonte de misericórdia para nós, eu confio em Vós!\"",
+    "source": "Diário de Santa Faustina Kowalska",
+    "language": "pt-BR"
+  },
+  {
+    "id": 15,
+    "slug": "consagracao-a-nossa-senhora",
+    "title": "Consagração a Nossa Senhora",
+    "category": "Orações Marianas",
+    "text": "Ó minha Senhora, ó minha Mãe, eu me ofereço todo a vós e, em prova da minha devoção para convosco, vos consagro neste dia meus olhos, meus ouvidos, minha boca, meu coração e todo o meu ser. E porque sou vosso, ó boa Mãe, guardai-me e defendei-me como coisa e propriedade vossa. Amém.",
+    "source": "Tradição da Igreja",
+    "language": "pt-BR"
+  },
+  {
+    "id": 16,
+    "slug": "oracao-antes-das-refeicoes",
+    "title": "Oração antes das Refeições",
+    "category": "Orações Cotidianas",
+    "text": "Abençoai-nos, Senhor, a nós e a estes alimentos que por vossa bondade vamos receber. Por Cristo, nosso Senhor. Amém. (Pai Nosso...)",
+    "source": "Tradição da Igreja",
+    "language": "pt-BR"
+  },
+  {
+    "id": 17,
+    "slug": "oracao-depois-das-refeicoes",
+    "title": "Oração depois das Refeições",
+    "category": "Orações Cotidianas",
+    "text": "Nós vos damos graças, Senhor Todo-Poderoso, por todos os vossos benefícios, Vós que viveis e reinais pelos séculos dos séculos. Amém.",
+    "source": "Tradição da Igreja",
+    "language": "pt-BR"
+  },
+  {
+    "id": 18,
+    "slug": "oracao-da-manha",
+    "title": "Oferecimento do Dia (Oração da Manhã)",
+    "category": "Orações Cotidianas",
+    "text": "Senhor, no início deste dia, venho pedir-vos a saúde, a força, a paz e a sabedoria. Quero olhar hoje o mundo com olhos cheios de amor, ser paciente, compreensivo, manso e prudente. Quero ver, além das aparências, vossos filhos como Vós mesmo os vedes, e assim não ver senão o bem em cada um. Cerrai meus ouvidos a toda calúnia. Guardai minha língua de toda maldade. Que só de bênçãos se encha meu espírito. Que eu seja tão bondoso e alegre que todos quantos se aproximarem de mim sintam a vossa presença. Senhor, revesti-me de vossa beleza, e que, no decurso deste dia, eu vos revele a todos. Amém.",
+    "source": "Tradição Devocional",
+    "language": "pt-BR"
+  },
+  {
+    "id": 19,
+    "slug": "oracao-da-noite",
+    "title": "Oração da Noite",
+    "category": "Orações Cotidianas",
+    "text": "Meu Deus, eu vos dou graças por este dia que termina. Perdoai-me as faltas que hoje cometi contra Vós e contra o próximo. Protegei-me durante o sono, livrai-me dos perigos e das tentações da noite. Coloco em vossas mãos a minha vida, a minha família e todos os que sofrem. Santo Anjo da Guarda, velai por mim. Em nome do Pai, do Filho e do Espírito Santo. Amém.",
+    "source": "Tradição Devocional",
+    "language": "pt-BR"
+  },
+  {
+    "id": 20,
+    "slug": "alma-de-cristo",
+    "title": "Alma de Cristo (Anima Christi)",
+    "category": "Orações Devocionais",
+    "text": "Alma de Cristo, santificai-me.\nCorpo de Cristo, salvai-me.\nSangue de Cristo, inebriai-me.\nÁgua do lado de Cristo, lavai-me.\nPaixão de Cristo, confortai-me.\nÓ bom Jesus, ouvi-me.\nDentro de vossas chagas, escondei-me.\nNão permitais que me separe de Vós.\nDo espírito maligno, defendei-me.\nNa hora da minha morte, chamai-me.\nE mandai-me ir para Vós,\npara que vos louve com os vossos Santos,\npelos séculos dos séculos. Amém.",
+    "source": "Século XIV / Atribuída ao Papa João XXII",
+    "language": "pt-BR"
+  },
+  {
+    "id": 21,
+    "slug": "ato-de-fe",
+    "title": "Ato de Fé",
+    "category": "Orações Teologais",
+    "text": "Meu Deus, eu creio firmemente que há um só Deus em três Pessoas distintas, Pai, Filho e Espírito Santo; que o Filho se fez homem e morreu por nós na cruz, e que nos dará o céu se guardarmos os seus mandamentos. Eu creio em tudo o que a Santa Igreja Católica crê e ensina, porque Vós, verdade infalível, o revelastes. Nesta fé quero viver e morrer. Amém.",
+    "source": "Catecismo",
+    "language": "pt-BR"
+  },
+  {
+    "id": 22,
+    "slug": "ato-de-esperanca",
+    "title": "Ato de Esperança",
+    "category": "Orações Teologais",
+    "text": "Meu Deus, eu espero, com firme confiança, que, pelos merecimentos de Jesus Cristo, me dareis a vossa graça neste mundo e a glória eterna no outro, porque Vós o prometestes e sois infinitamente fiel and poderoso. Amém.",
+    "source": "Catecismo",
+    "language": "pt-BR"
+  },
+  {
+    "id": 23,
+    "slug": "ato-de-caridade",
+    "title": "Ato de Caridade",
+    "category": "Orações Teologais",
+    "text": "Meu Deus, eu vos amo de todo o meu coração e sobre todas as coisas, porque sois infinitamente bom e perfeito; e amo ao meu próximo como a mim mesmo, por vosso amor. Perdoo a todos os que me ofenderam, e peço perdão a todos os que ofendi. Amém.",
+    "source": "Catecismo",
+    "language": "pt-BR"
+  },
+  {
+    "id": 24,
+    "slug": "santo-terco",
+    "title": "Santo Terço (Terço Mariano)",
+    "category": "Terços",
+    "text": "Como rezar o Santo Terço:\n\n1. Oferecimento do Terço:\n\"Divino Jesus, eu Vos ofereço este terço que vou rezar, contemplando os mistérios da nossa Redenção. Concedei-me, pela intercessão de Maria, Vossa Mãe Santíssima, a quem o dirijo, as virtudes necessárias para bem rezá-lo e a graça de ganhar as indulgências anexas a esta devoção.\"\n\n2. Credo (Segurando a Cruz do Terço).\n3. Pai Nosso (Na primeira conta grande).\n4. Três Ave Marias (Nas três contas pequenas, pedindo o aumento da Fé, Esperança e Caridade).\n5. Glória ao Pai.\n\nEm cada um dos 5 Mistérios (dezenas):\n- Anunciar o mistério do dia (Gozosos, Dolorosos, Gloriosos ou Luminosos).\n- 1 Pai Nosso (na conta grande).\n- 10 Ave Marias (nas dez contas pequenas).\n- 1 Glória ao Pai.\n- Jaculatória: \"Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno, levai as almas todas para o céu e socorrei principalmente as que mais precisarem.\"\n\nEncerramento (Salve Rainha).",
+    "source": "Tradição da Igreja (Revelado a São Domingos)",
+    "language": "pt-BR"
+  },
+  {
+    "id": 25,
+    "slug": "terco-de-sao-jose",
+    "title": "Terço de São José",
+    "category": "Terços",
+    "text": "Início:\nV. Deus, vinde em meu auxílio.\nR. Senhor, apressai-Vos em socorrer-me.\n(Glória ao Pai... Credo...)\n\nNas contas grandes (Pai Nosso):\n\"Meu glorioso São José, nas vossas maiores aflições e tribulações, o anjo não vos valeu? Valei-me, São José!\"\n\nNas contas pequenas (Ave Maria):\n\"São José, valei-me!\"\n\nEncerramento:\n\"Lembrai-vos, ó puríssimo Esposo da Virgem Maria, meu doce protetor São José, que nunca se ouviu dizer que alguém tivesse invocado o vosso patrocínio e solicitado o vosso auxílio, sem ter sido por vós consolado. Com esta confiança, venho à vossa presença e a vós me recomendo com fervor. Não desprezeis as minhas súplicas, ó pai adotivo do Redentor, mas acolhei-as propício e dignai-vos atendê-las. Amém.\"",
+    "source": "Tradição Devocional",
+    "language": "pt-BR"
+  },
+  {
+    "id": 26,
+    "slug": "terco-da-libertacao",
+    "title": "Terço da Libertação",
+    "category": "Terços",
+    "text": "Início: Credo.\n\nNas contas grandes:\n\"Se Jesus me libertar, serei verdadeiramente livre!\"\n(Se for rezar por outra pessoa: \"Se Jesus libertar [Nome], ele/ela será verdadeiramente livre!\")\n\nNas contas pequenas:\n\"Jesus, tende misericórdia de mim! Jesus, curai-me! Jesus, salvai-me! Jesus, libertai-me!\"\n(Ou intercedendo por outra pessoa: \"Jesus, tende misericórdia de [Nome]! Jesus, curai-o(a)! Jesus, salvai-o(a)! Jesus, libertai-o(a)!\")\n\nEncerramento: Salve Rainha.",
+    "source": "Tradição Devocional",
+    "language": "pt-BR"
+  },
+  {
+    "id": 27,
+    "slug": "terco-das-santas-chagas",
+    "title": "Terço das Santas Chagas de Jesus",
+    "category": "Terços",
+    "text": "Início:\n\"Ó Jesus, Divino Redentor, tende misericórdia de nós e do mundo inteiro. Amém.\"\n(Deus Santo, Deus Forte, Deus Imortal...)\n\nNas contas grandes (Pai Nosso):\n\"Eterno Pai, eu Vos ofereço as Chagas de nosso Senhor Jesus Cristo, para curar as de nossas almas.\"\n\nNas contas pequenas (Ave Maria):\n\"Meu Jesus, perdão e misericórdia, pelos méritos de Vossas Santas Chagas.\"\n\nFinal: Rezar 3 vezes:\n\"Eterno Pai, eu Vos ofereço as Chagas de nosso Senhor Jesus Cristo, para curar as de nossas almas.\"",
+    "source": "Revelado à Irmã Maria Marta Chambon",
+    "language": "pt-BR"
+  }
+]
