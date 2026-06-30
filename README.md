@@ -89,10 +89,10 @@ FastAPI gera documentação interativa automaticamente. Você pode testar todas 
 
 ## 📡 Exemplos de Chamadas e Respostas JSON
 
-### 1. Verificar integridade da API (`GET /health`)
+### 1. Verificar integridade da API (`GET /api/v1/health`)
 **Chamada:**
 ```bash
-curl -X GET http://localhost:8000/health
+curl -X GET http://localhost:8000/api/v1/health
 ```
 **Resposta:**
 ```json
@@ -103,12 +103,12 @@ curl -X GET http://localhost:8000/health
 }
 ```
 
-### 2. Listar orações (`GET /prayers`)
-Retorna a lista completa de orações. Suporta filtro por categoria através do parâmetro `category` (ex: `/prayers?category=Orações Marianas`).
+### 2. Listar orações (`GET /api/v1/prayers`)
+Retorna a lista completa de orações. Suporta filtro por categoria através do parâmetro `category` (ex: `/api/v1/prayers?category=Orações Marianas`).
 
 **Chamada:**
 ```bash
-curl -X GET http://localhost:8000/prayers
+curl -X GET http://localhost:8000/api/v1/prayers
 ```
 **Resposta (Exemplo resumido):**
 ```json
@@ -125,10 +125,10 @@ curl -X GET http://localhost:8000/prayers
 ]
 ```
 
-### 3. Buscar oração por slug (`GET /prayers/{slug}`)
+### 3. Buscar oração por slug (`GET /api/v1/prayers/{slug}`)
 **Chamada:**
 ```bash
-curl -X GET http://localhost:8000/prayers/pai-nosso
+curl -X GET http://localhost:8000/api/v1/prayers/pai-nosso
 ```
 **Resposta:**
 ```json
@@ -143,12 +143,12 @@ curl -X GET http://localhost:8000/prayers/pai-nosso
 }
 ```
 
-### 4. Pesquisar orações (`GET /prayers/search?q={query}`)
+### 4. Pesquisar orações (`GET /api/v1/prayers/search?q={query}`)
 Busca case-insensitive por título, texto ou categoria.
 
 **Chamada:**
 ```bash
-curl -X GET "http://localhost:8000/prayers/search?q=espirito"
+curl -X GET "http://localhost:8000/api/v1/prayers/search?q=espirito"
 ```
 **Resposta (Exemplo):**
 ```json
@@ -165,16 +165,16 @@ curl -X GET "http://localhost:8000/prayers/search?q=espirito"
 ]
 ```
 
-### 5. Obter oração aleatória (`GET /prayers/random`)
+### 5. Obter oração aleatória (`GET /api/v1/prayers/random`)
 **Chamada:**
 ```bash
-curl -X GET http://localhost:8000/prayers/random
+curl -X GET http://localhost:8000/api/v1/prayers/random
 ```
 
-### 6. Listar categorias do exame de consciência (`GET /examination/categories`)
+### 6. Listar categorias do exame de consciência (`GET /api/v1/examination/categories`)
 **Chamada:**
 ```bash
-curl -X GET http://localhost:8000/examination/categories
+curl -X GET http://localhost:8000/api/v1/examination/categories
 ```
 **Resposta:**
 ```json
@@ -191,10 +191,10 @@ curl -X GET http://localhost:8000/examination/categories
 ]
 ```
 
-### 7. Obter perguntas de uma categoria (`GET /examination/{category}`)
+### 7. Obter perguntas de uma categoria (`GET /api/v1/examination/{category}`)
 **Chamada:**
 ```bash
-curl -X GET http://localhost:8000/examination/Família
+curl -X GET http://localhost:8000/api/v1/examination/Família
 ```
 **Resposta:**
 ```json

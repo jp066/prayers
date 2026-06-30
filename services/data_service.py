@@ -2,8 +2,8 @@ import json
 import random
 import unicodedata
 from typing import List, Optional
-from apps.prayers.core.config import settings
-from apps.prayers.models.schemas import Prayer, ExaminationCategory
+from core.config import settings
+from models.schemas import Prayer, ExaminationCategory
 
 class DataService:
     def __init__(self) -> None:

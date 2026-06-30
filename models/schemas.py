@@ -10,6 +10,10 @@ class Prayer(BaseModel):
     source: str = Field(..., description="Origem, autor ou fonte da oração")
     language: str = Field("pt-BR", description="Idioma da oração (padrão: pt-BR)")
 
+class ExaminationQuestion(BaseModel):
+    text: str = Field(..., description="Texto da pergunta reflexiva")
+    response: bool = Field(..., description="Resposta indicadora de pecado (true para Sim, false para Não)")
+
 class ExaminationCategory(BaseModel):
     category: str = Field(..., description="Nome da categoria do exame de consciência")
-    questions: List[str] = Field(..., description="Lista de perguntas reflexivas para a categoria")
+    questions: List[ExaminationQuestion] = Field(..., description="Lista de perguntas reflexivas estruturadas com respostas")

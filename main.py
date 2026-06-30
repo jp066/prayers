@@ -1,7 +1,7 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, APIRouter
 from fastapi.middleware.cors import CORSMiddleware
-from apps.prayers.core.config import settings
-from apps.prayers.api import prayers_router, examination_router
+from core.config import settings
+from api import prayers_router, examination_router
 
 app = FastAPI(
     title=settings.PROJECT_NAME,
@@ -23,11 +23,12 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Registro dos roteadores de endpoint
-app.include_router(prayers_router.router)
-app.include_router(examination_router.router)
+api = APIRouter(prefix="/api/v1")
 
-@app.get("/health", tags=["Infraestrutura"], summary="Verificar integridade da API")
+api.include_router(prayers_router.router)
+api.include_router(examination_router.router)
+
+@api.get("/health", tags=["Infraestrutura"], summary="Verificar integridade da API")
 def health_check():
     """
     Retorna o status atual de funcionamento da API para checagem de integridade (health check).
@@ -37,6 +38,8 @@ def health_check():
         "project": settings.PROJECT_NAME,
         "version": settings.VERSION
     }
+
+app.include_router(api)
 
 if __name__ == "__main__":
     import uvicorn

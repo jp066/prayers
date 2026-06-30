@@ -2,84 +2,198 @@
   {
     "category": "Introdução",
     "questions": [
-      "Busco sinceramente aproximar-me de Deus com um coração humilde e contrito neste exame de consciência?",
-      "Reconheço que Deus me ama infinitamente e que Sua misericórdia é maior do que qualquer pecado meu?",
-      "Estou disposto a confessar todos os meus pecados graves sem ocultar nada por vergonha ou medo?"
+      {
+        "text": "Busco sinceramente aproximar-me de Deus com um coração humilde e contrito neste exame de consciência?",
+        "response": false
+      },
+      {
+        "text": "Reconheço que Deus me ama infinitamente e que Sua misericórdia é maior do que qualquer pecado meu?",
+        "response": false
+      },
+      {
+        "text": "Estou disposto a confessar todos os meus pecados graves sem ocultar nada por vergonha ou medo?",
+        "response": false
+      }
     ]
   },
   {
     "category": "Amor a Deus",
     "questions": [
-      "Amo a Deus sobre todas as coisas, ou tenho colocado outros interesses em primeiro lugar (dinheiro, carreira, status, prazeres)?",
-      "Dedico tempo diário à oração e ao relacionamento íntimo com Deus?",
-      "Consenti em dúvidas voluntárias contra a fé católica ou duvidei da misericórdia de Deus?",
-      "Recorri a práticas supersticiosas, astrologia, leitura de cartas, espiritismo, magia ou outras correntes contrárias à confiança exclusiva em Deus?",
-      "Usei o nome de Deus sem o devido respeito, em vão, ou para fazer juramentos falsos?",
-      "Faltei à Santa Missa aos domingos ou dias de preceito por preguiça ou negligência própria?",
-      "Santifiquei o domingo como um dia dedicado a Deus, à família e ao descanso necessário?"
+      {
+        "text": "Amo a Deus sobre todas as coisas, ou tenho colocado outros interesses em primeiro lugar (dinheiro, carreira, status, prazeres)?",
+        "response": false
+      },
+      {
+        "text": "Dedico tempo diário à oração e ao relacionamento íntimo com Deus?",
+        "response": false
+      },
+      {
+        "text": "Consenti em dúvidas voluntárias contra a fé católica ou duvidei da misericórdia de Deus?",
+        "response": true
+      },
+      {
+        "text": "Recorri a práticas supersticiosas, astrologia, leitura de cartas, espiritismo, magia ou outras correntes contrárias à confiança exclusiva em Deus?",
+        "response": true
+      },
+      {
+        "text": "Usei o nome de Deus sem o devido respeito, em vão, ou para fazer juramentos falsos?",
+        "response": true
+      },
+      {
+        "text": "Faltei à Santa Missa aos domingos ou dias de preceito por preguiça ou negligência própria?",
+        "response": true
+      },
+      {
+        "text": "Santifiquei o domingo como um dia dedicado a Deus, à família e ao descanso necessário?",
+        "response": false
+      }
     ]
   },
   {
     "category": "Vida sacramental",
     "questions": [
-      "Aproximei-me do Sacramento da Reconciliação (Confissão) com sinceridade e contrição de coração pelo menos uma vez ao ano?",
-      "Comunguei em estado de pecado grave sem antes ter feito uma confissão sacramental bem-sucedida?",
-      "Recebi a Eucaristia com o devido respeito, devoção e observando o jejum eucarístico mínimo de uma hora?",
-      "Cumpro os preceitos de jejum e abstinência prescritos pela Igreja (por exemplo, na Quarta-feira de Cinzas e Sexta-feira Santa)?"
+      {
+        "text": "Aproximei-me do Sacramento da Reconciliação (Confissão) com sinceridade e contrição de coração pelo menos uma vez ao ano?",
+        "response": false
+      },
+      {
+        "text": "Comunguei em estado de pecado grave sem antes ter feito uma confissão sacramental bem-sucedida?",
+        "response": true
+      },
+      {
+        "text": "Recebi a Eucaristia com o devido respeito, devoção e observando o jejum eucarístico mínimo de uma hora?",
+        "response": false
+      },
+      {
+        "text": "Cumpro os preceitos de jejum e abstinência prescritos pela Igreja (por exemplo, na Quarta-feira de Cinzas e Sexta-feira Santa)?",
+        "response": false
+      }
     ]
   },
   {
     "category": "Família",
     "questions": [
-      "Fui desobediente, desrespeitoso ou desatencioso com meus pais, avós ou aqueles que têm autoridade legítima sobre mim?",
-      "Tenho sido paciente, amoroso e compreensivo com meu cônjuge, buscando construir um lar cristão?",
-      "Sou negligente na educação cristã de meus filhos, deixando de ensiná-los a orar e a viver a fé?",
-      "Busco apoiar material, emocional e espiritualmente meus familiares em suas necessidades?"
+      {
+        "text": "Fui desobediente, desrespeitoso ou desatencioso com meus pais, avós ou aqueles que têm autoridade legítima sobre mim?",
+        "response": true
+      },
+      {
+        "text": "Tenho sido paciente, amoroso e compreensivo com meu cônjuge, buscando construir um lar cristão?",
+        "response": false
+      },
+      {
+        "text": "Sou negligente na educação cristã de meus filhos, deixando de ensiná-los a orar e a viver a fé?",
+        "response": true
+      },
+      {
+        "text": "Busco apoiar material, emocional e espiritualmente meus familiares em suas necessidades?",
+        "response": false
+      }
     ]
   },
   {
     "category": "Trabalho",
     "questions": [
-      "Sou preguiçoso no cumprimento de meus deveres profissionais, escolares ou domésticos?",
-      "Desperdicei tempo no trabalho que deveria ser dedicado às minhas tarefas ou usei recursos do meu empregador indevidamente?",
-      "Fui desonesto em negócios, contratos, exames escolares ou relatórios?",
-      "Trato meus colegas de trabalho, funcionários ou patrões com justiça, respeito e dignidade?"
+      {
+        "text": "Sou preguiçoso no cumprimento de meus deveres profissionais, escolares ou domésticos?",
+        "response": true
+      },
+      {
+        "text": "Desperdicei tempo no trabalho que deveria ser dedicado às minhas tarefas ou usei recursos do meu empregador indevidamente?",
+        "response": true
+      },
+      {
+        "text": "Fui desonesto em negócios, contratos, exames escolares ou relatórios?",
+        "response": true
+      },
+      {
+        "text": "Trato meus colegas de trabalho, funcionários ou patrões com justiça, respeito e dignidade?",
+        "response": false
+      }
     ]
   },
   {
     "category": "Caridade",
     "questions": [
-      "Alimentei ódios, rancores, desejos de vingança ou recusei-me a perdoar alguém?",
-      "Fui violento física ou verbalmente, ou induzi outros ao pecado por meio de mau exemplo ou conselho?",
-      "Falei mal dos outros, espalhei fofocas, calúnias ou mentiras que prejudicaram a reputação alheia?",
-      "Julguei precipitadamente as intenções alheias sem fundamento?",
-      "Ajudei o próximo necessitado conforme minhas possibilidades ou fechei os olhos à caridade cristã?"
+      {
+        "text": "Alimentei ódios, rancores, desejos de vingança ou recusei-me a perdoar alguém?",
+        "response": true
+      },
+      {
+        "text": "Fui violento física ou verbalmente, ou induzi outros ao pecado por meio de mau exemplo ou conselho?",
+        "response": true
+      },
+      {
+        "text": "Falei mal dos outros, espalhei fofocas, calúnias ou mentiras que prejudicaram a reputação alheia?",
+        "response": true
+      },
+      {
+        "text": "Julguei precipitadamente as intenções alheias sem fundamento?",
+        "response": true
+      },
+      {
+        "text": "Ajudei o próximo necessitado conforme minhas possibilidades ou fechei os olhos à caridade cristã?",
+        "response": false
+      }
     ]
   },
   {
     "category": "Pureza",
     "questions": [
-      "Consenti em pensamentos, olhares ou desejos impuros voluntários?",
-      "Busquei ativamente conteúdos pornográficos na internet, filmes ou revistas?",
-      "Pratiquei atos impuros comigo mesmo (masturbação) ou com outras pessoas fora do matrimônio cristão?",
-      "Visto-me com modéstia e decência, respeitando meu corpo e o dos outros como templos do Espírito Santo?",
-      "Evito conversas obscenas ou piadas de duplo sentido que rebaixam a dignidade humana?"
+      {
+        "text": "Consenti em pensamentos, olhares ou desejos impuros voluntários?",
+        "response": true
+      },
+      {
+        "text": "Busquei ativamente conteúdos pornográficos na internet, filmes ou revistas?",
+        "response": true
+      },
+      {
+        "text": "Pratiquei atos impuros comigo mesmo (masturbação) ou com outras pessoas fora do matrimônio cristão?",
+        "response": true
+      },
+      {
+        "text": "Visto-me com modéstia e decência, respeitando meu corpo e o dos outros como templos do Espírito Santo?",
+        "response": false
+      },
+      {
+        "text": "Evito conversas obscenas ou piadas de duplo sentido que rebaixam a dignidade humana?",
+        "response": false
+      }
     ]
   },
   {
     "category": "Justiça",
     "questions": [
-      "Roubei, peguei ou retive algo que pertence a outra pessoa sem o seu consentimento?",
-      "Reparei os danos causados aos bens de terceiros ou devolvi o que peguei emprestado?",
-      "Fui invejoso em relação aos bens, talentos ou conquistas de outras pessoas?",
-      "Gasto dinheiro excessivamente com caprichos e vaidades, negligenciando a partilha justa com a Igreja ou com os necessitados?"
+      {
+        "text": "Roubei, peguei ou retive algo que pertence a outra pessoa sem o seu consentimento?",
+        "response": true
+      },
+      {
+        "text": "Reparei os danos causados aos bens de terceiros ou devolvi o que peguei emprestado?",
+        "response": false
+      },
+      {
+        "text": "Fui invejoso em relação aos bens, talentos ou conquistas de outras pessoas?",
+        "response": true
+      },
+      {
+        "text": "Gasto dinheiro excessivamente com caprichos e vaidades, negligenciando a partilha justa com a Igreja ou com os necessitados?",
+        "response": true
+      }
     ]
   },
   {
     "category": "Encerramento",
     "questions": [
-      "Tenho o propósito sincero de evitar as ocasiões de pecado e lutar contra os meus defeitos dominantes?",
-      "Peço perdão a Deus com um espírito humilde e confio na Sua graça para guiar meus passos a partir de hoje?"
+      {
+        "text": "Tenho o propósito sincero de evitar as ocasiões de pecado e lutar contra os meus defeitos dominantes?",
+        "response": false
+      },
+      {
+        "text": "Peço perdão a Deus com um espírito humilde e confio na Sua graça para guiar meus passos a partir de hoje?",
+        "response": false
+      }
     ]
   }
 ]

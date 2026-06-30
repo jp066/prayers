@@ -1,7 +1,7 @@
 from fastapi import APIRouter, HTTPException, Query
 from typing import List, Optional
-from apps.prayers.models.schemas import Prayer
-from apps.prayers.services.data_service import data_service
+from models.schemas import Prayer
+from services.data_service import data_service
 
 router = APIRouter(prefix="/prayers", tags=["Orações"])
 
