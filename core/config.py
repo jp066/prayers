@@ -14,6 +14,7 @@ class Settings(BaseSettings):
     DATA_PATH: Path = BASE_DIR / "data"
     PRAYERS_FILE: Path = DATA_PATH / "prayers.json"
     EXAMINATION_FILE: Path = DATA_PATH / "examination_of_conscience.json"
+    BIBLE_FILE: Path = DATA_PATH / "biblia_matos_soares.json"
 
     class Config:
         case_sensitive = True

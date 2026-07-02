@@ -1,8 +1,8 @@
 from fastapi import FastAPI, APIRouter
 from fastapi.middleware.cors import CORSMiddleware
 from core.config import settings
-from api import prayers_router, examination_router
-
+from api import prayers_router, examination_router, bible_router
+ 
 app = FastAPI(
     title=settings.PROJECT_NAME,
     version=settings.VERSION,
@@ -27,6 +27,7 @@ api = APIRouter(prefix="/api/v1")
 
 api.include_router(prayers_router.router)
 api.include_router(examination_router.router)
+api.include_router(bible_router.router)
 
 @api.get("/health", tags=["Infraestrutura"], summary="Verificar integridade da API")
 def health_check():
